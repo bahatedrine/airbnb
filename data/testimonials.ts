@@ -1,0 +1,58 @@
+import { Testimonial } from '@/types';
+
+export const testimonials: Testimonial[] = [
+  {
+    id: '1',
+    name: 'Aisha Nakamya',
+    avatar: 'https://i.pravatar.cc/150?img=1',
+    rating: 5,
+    text: 'Absolutely stunning apartment in Kololo! The views were breathtaking and the amenities exceeded our expectations. The host was incredibly responsive and even arranged airport pickup for us. Will definitely be coming back!',
+    date: '2025-12-15',
+    stayLocation: 'Kololo Luxury 2BR Apartment',
+  },
+  {
+    id: '2',
+    name: 'Joseph Ssempijja',
+    avatar: 'https://i.pravatar.cc/150?img=3',
+    rating: 5,
+    text: 'The Muyenga villa was a dream come true. Waking up to Lake Victoria views every morning was magical. The pool, the garden, the privacy — everything was perfect. Kampala Elite Stays truly understands luxury hospitality.',
+    date: '2025-11-28',
+    stayLocation: 'Muyenga Hilltop Villa',
+  },
+  {
+    id: '3',
+    name: 'Florence Namutebi',
+    avatar: 'https://i.pravatar.cc/150?img=5',
+    rating: 4,
+    text: 'Great value for money in Bugolobi. The apartment was clean, well-furnished, and the location was perfect for exploring the city. WiFi was fast enough for my remote work needs. The only improvement would be adding a gym.',
+    date: '2025-10-20',
+    stayLocation: 'Bugolobi Executive Home',
+  },
+  {
+    id: '4',
+    name: 'Ronald Mugisha',
+    avatar: 'https://i.pravatar.cc/150?img=8',
+    rating: 5,
+    text: 'I\'ve stayed at several properties through Kampala Elite Stays and they never disappoint. The booking process is seamless, Mobile Money payments make it so convenient, and their customer support is available whenever you need them.',
+    date: '2025-09-14',
+    stayLocation: 'Nakasero Executive Suite',
+  },
+  {
+    id: '5',
+    name: 'Patience Atuhaire',
+    avatar: 'https://i.pravatar.cc/150?img=9',
+    rating: 5,
+    text: 'As a frequent business traveler to Kampala, finding Kampala Elite Stays was a game-changer. Professional, secure, and consistently high-quality properties. The Nakasero suite had everything I needed for a productive business trip.',
+    date: '2025-08-05',
+    stayLocation: 'Nakasero Executive Suite',
+  },
+  {
+    id: '6',
+    name: 'Brian Lubega',
+    avatar: 'https://i.pravatar.cc/150?img=11',
+    rating: 4,
+    text: 'Stayed at the Buziga Lake View Villa for a family reunion and it was spectacular. The kids loved the pool, the adults enjoyed the BBQ area, and the views were simply unmatched. Great property for group stays.',
+    date: '2025-07-22',
+    stayLocation: 'Buziga Lake View Villa',
+  },
+];

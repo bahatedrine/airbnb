@@ -1,26 +1,157 @@
 @import "tailwindcss";
 
+@theme {
+  --color-primary: var(--primary);
+  --color-primary-light: var(--primary-light);
+  --color-primary-dark: var(--primary-dark);
+
+  --color-bg: var(--bg);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-card: var(--bg-card);
+  --color-bg-elevated: var(--bg-elevated);
+
+  --color-text: var(--text);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-text-inverse: var(--text-inverse);
+
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-border: var(--border);
+  --color-border-light: var(--border-light);
+  --color-overlay: var(--overlay);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-badge: var(--badge);
+
+  --font-heading: "Inter", "SF Pro Display", system-ui, sans-serif;
+  --font-body: "Inter", "SF Pro Text", system-ui, sans-serif;
+
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --primary: #4A3728;
+  --primary-light: #6B5344;
+  --primary-dark: #2E1F14;
+
+  --bg: #FFFFFF;
+  --bg-secondary: #F8F7F4;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #F1EDE8;
+
+  --text: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --text-muted: #8A8A8A;
+  --text-inverse: #FFFFFF;
+
+  --accent: #4A3728;
+  --accent-hover: #6B5344;
+  --border: #E5E0DB;
+  --border-light: #F0ECE7;
+  --overlay: rgba(0, 0, 0, 0.5);
+  --success: #2D6A4F;
+  --warning: #D4A056;
+  --badge: #C17F3E;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+[data-theme='dark'] {
+  --primary: #C9A882;
+  --primary-light: #DFC4A6;
+  --primary-dark: #A68B6B;
+
+  --bg: #0A0A0A;
+  --bg-secondary: #141414;
+  --bg-card: #1A1A1A;
+  --bg-elevated: #222222;
+
+  --text: #F5F5F5;
+  --text-secondary: #B0B0B0;
+  --text-muted: #666666;
+  --text-inverse: #0A0A0A;
+
+  --accent: #C9A882;
+  --accent-hover: #DFC4A6;
+  --border: #2A2A2A;
+  --border-light: #1F1F1F;
+  --overlay: rgba(0, 0, 0, 0.7);
+  --success: #4ADE80;
+  --warning: #FBBF24;
+  --badge: #D4A056;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+::selection {
+  background-color: var(--primary);
+  color: var(--text-inverse);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.swiper-pagination-bullet {
+  background: var(--text-muted) !important;
+  opacity: 0.5 !important;
+}
+.swiper-pagination-bullet-active {
+  background: var(--primary) !important;
+  opacity: 1 !important;
+}
+
+/* Phone Input Styles */
+.phone-input-custom .PhoneInputInput {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text);
+  font-size: 0.875rem;
+  width: 100%;
+}
+.phone-input-custom .PhoneInputInput::placeholder {
+  color: var(--text-muted);
+}
+.phone-input-custom .PhoneInputCountry {
+  margin-right: 0.5rem;
+}
+.phone-input-custom .PhoneInputCountrySelectArrow {
+  color: var(--text-muted);
+  opacity: 0.7;
+}
+.phone-input-custom .PhoneInputCountrySelect {
+  background: var(--bg-card);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+.phone-input-custom .PhoneInputCountrySelect option {
+  background: var(--bg-card);
+  color: var(--text);
 }

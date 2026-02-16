@@ -1,0 +1,68 @@
+import { Neighborhood } from '@/types';
+
+export const neighborhoods: Neighborhood[] = [
+  {
+    name: 'Kololo',
+    slug: 'kololo',
+    description: 'Kampala\'s most prestigious diplomatic quarter with upscale living',
+    propertyCount: 24,
+    priceRange: 'UGX 350,000 – 600,000',
+    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600',
+  },
+  {
+    name: 'Nakasero',
+    slug: 'nakasero',
+    description: 'City center business district with executive suites',
+    propertyCount: 18,
+    priceRange: 'UGX 400,000 – 700,000',
+    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600',
+  },
+  {
+    name: 'Muyenga',
+    slug: 'muyenga',
+    description: 'Scenic hilltop views and expat-favorite villas',
+    propertyCount: 15,
+    priceRange: 'UGX 250,000 – 500,000',
+    image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600',
+  },
+  {
+    name: 'Ntinda',
+    slug: 'ntinda',
+    description: 'Vibrant urban residential neighborhood',
+    propertyCount: 22,
+    priceRange: 'UGX 180,000 – 350,000',
+    image: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=600',
+  },
+  {
+    name: 'Lubowa',
+    slug: 'lubowa',
+    description: 'Exclusive gated estates with luxury villas',
+    propertyCount: 12,
+    priceRange: 'UGX 300,000 – 550,000',
+    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600',
+  },
+  {
+    name: 'Bugolobi',
+    slug: 'bugolobi',
+    description: 'Central location near Village Mall',
+    propertyCount: 20,
+    priceRange: 'UGX 250,000 – 450,000',
+    image: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600',
+  },
+  {
+    name: 'Naguru',
+    slug: 'naguru',
+    description: 'Peaceful high-end diplomatic residences',
+    propertyCount: 14,
+    priceRange: 'UGX 300,000 – 500,000',
+    image: 'https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=600',
+  },
+  {
+    name: 'Buziga',
+    slug: 'buziga',
+    description: 'Lake Victoria views with premium villas',
+    propertyCount: 10,
+    priceRange: 'UGX 280,000 – 450,000',
+    image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600',
+  },
+];
